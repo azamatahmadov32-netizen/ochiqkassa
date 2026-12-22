@@ -1,0 +1,14 @@
+[project]
+name = "ochiqkassa"
+version = "0.1.0"
+description = "OchiqKassa — do'konlar uchun ochiq kodli kassa, nasiya daftar va ombor dasturi"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+ochiqkassa = "ochiqkassa.__main__:main"
+
+[tool.setuptools]
+packages = ["ochiqkassa"]
